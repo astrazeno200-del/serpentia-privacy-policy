@@ -1,1 +1,0 @@
-# serpentia-privacy-policy
